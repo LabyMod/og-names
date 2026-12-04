@@ -520,7 +520,6 @@ feel
 feeling
 few
 field
-fiend
 fight
 figure
 file
@@ -1223,7 +1222,6 @@ setting
 sex
 shake
 shame
-shanty
 shape
 share
 she
@@ -1376,7 +1374,6 @@ sympathy
 symptom
 system
 table
-tablespoon
 tackle
 tactic
 tale
@@ -1394,7 +1391,6 @@ teaching
 teal
 team
 tear
-teaspoon
 technology
 teenager
 telephone
