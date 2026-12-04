@@ -1,4 +1,5 @@
 aesthetic
+asleep
 colorblind
 diplomatic
 eerie
@@ -17,6 +18,7 @@ solitary
 stiff
 swift
 tough
+undone
 vivid
 wealthy
 yum
