@@ -122,7 +122,6 @@ complain
 complement
 complete
 comply
-compose
 comprehend
 comprise
 compromise
@@ -176,14 +175,12 @@ defeat
 defend
 define
 deform
-defraud
 delete
 deliver
 demonstrate
 deny
 depart
 depend
-depict
 derive
 descend
 describe
@@ -583,7 +580,6 @@ sweep
 take
 tend
 terminate
-testify
 thank
 think
 threaten
