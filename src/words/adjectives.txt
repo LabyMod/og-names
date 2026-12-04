@@ -4,6 +4,7 @@ colorblind
 diplomatic
 eager
 eerie
+erect
 fertile
 grim
 grumpy
@@ -17,6 +18,8 @@ outrageous
 sentimental
 slender
 solitary
+stiff
+swift
 tough
 undone
 vivid
